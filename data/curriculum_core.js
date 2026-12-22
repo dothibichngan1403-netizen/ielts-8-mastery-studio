@@ -1,0 +1,340 @@
+/* -*- coding: utf-8 -*- */
+/* Core Australia benchmarks, 12-week roadmap, Aussie accent guide, and Band 6.5 -> 8.0+ diagnostics */
+window.IELTS_DATA = window.IELTS_DATA || {};
+
+window.IELTS_DATA.AUSTRALIA_BENCHMARKS = {
+  officialDisclaimer:
+    "Lưu ý quan trọng: Các mức điểm IELTS Academic dưới đây là mốc tham chiếu phổ biến để lập kế hoạch ôn tập du học Úc. Yêu cầu điểm tối thiểu (bao gồm điểm từng kỹ năng, hiệu lực bài thi và chính sách chấp nhận One Skill Retake) thay đổi theo từng trường, từng ngành học và quy định thị thực của Bộ Nội vụ Úc (Department of Home Affairs). Vui lòng luôn xác minh trực tiếp trên cổng tuyển sinh chính thức của trường và trang chủ immi.homeaffairs.gov.au tại thời điểm nộp hồ sơ.",
+  universities: [
+    {
+      name: "University of Melbourne",
+      city: "Melbourne, VIC",
+      tier: "Go8",
+      undergrad: "6.5 (không kỹ năng < 6.0)",
+      postgrad: "6.5–7.0 (tùy khoa)",
+      competitive: "Luật, Sư phạm, Y: 7.0–7.5 (Writing 7.0+)",
+    },
+    {
+      name: "UNSW Sydney",
+      city: "Sydney, NSW",
+      tier: "Go8",
+      undergrad: "6.5 (không kỹ năng < 6.0)",
+      postgrad: "6.5–7.0 (Business/Law 7.0)",
+      competitive: "Y khoa, Giảng dạy: 7.0–7.5+",
+    },
+    {
+      name: "University of Sydney",
+      city: "Sydney, NSW",
+      tier: "Go8",
+      undergrad: "6.5–7.0 (không kỹ năng < 6.0)",
+      postgrad: "6.5–7.0 (tùy ngành)",
+      competitive: "Điều dưỡng, Luật, Giáo dục: 7.0–7.5",
+    },
+    {
+      name: "Australian National University (ANU)",
+      city: "Canberra, ACT",
+      tier: "Go8",
+      undergrad: "6.5 (không kỹ năng < 6.0)",
+      postgrad: "6.5–7.0 (Chính sách công/Luật: 7.0)",
+      competitive: "Nghiên cứu/Tiến sĩ: 7.0+ ưu tiên Writing 7.0+",
+    },
+    {
+      name: "University of Queensland (UQ)",
+      city: "Brisbane, QLD",
+      tier: "Go8",
+      undergrad: "6.5 (không kỹ năng < 6.0)",
+      postgrad: "6.5–7.0 (không kỹ năng < 6.0–6.5)",
+      competitive: "Y tế đồng minh, Giáo dục: 7.0–7.5",
+    },
+    {
+      name: "Monash University",
+      city: "Melbourne, VIC",
+      tier: "Go8",
+      undergrad: "6.5 (không kỹ năng < 6.0)",
+      postgrad: "6.5–7.0 (MBA/Luật: 7.0)",
+      competitive: "Dược, Sư phạm, Điều dưỡng: 7.0–7.5",
+    },
+    {
+      name: "University of Western Australia (UWA)",
+      city: "Perth, WA",
+      tier: "Go8",
+      undergrad: "6.5 (không kỹ năng < 6.0)",
+      postgrad: "6.5–7.0",
+      competitive: "Y, Nha khoa, Kiến trúc nâng cao: 7.0+",
+    },
+    {
+      name: "Adelaide University (liên minh UoA)",
+      city: "Adelaide, SA",
+      tier: "Go8",
+      undergrad: "6.5 (không kỹ năng < 6.0)",
+      postgrad: "6.5–7.0",
+      competitive: "Sức khỏe & Giáo dục: 7.0–7.5+",
+    },
+  ],
+  pathways: [
+    {
+      label: "Đại học (Bachelor - đa số ngành)",
+      typical: "6.5 (từng kỹ năng ≥ 6.0)",
+      advantage80: "Lợi thế cạnh tranh học bổng Merit 20–50%, miễn học phần ELICOS.",
+    },
+    {
+      label: "Sau đại học (Master / PhD)",
+      typical: "6.5–7.0 (Writing thường ≥ 6.5)",
+      advantage80: "Đủ tự tin viết luận nghiên cứu 3.000–5.000 từ & bảo vệ seminar.",
+    },
+    {
+      label: "Y khoa / Điều dưỡng (AHPRA) / Giáo dục",
+      typical: "7.0–7.5+ (thường yêu cầu đồng đều 4 kỹ năng)",
+      advantage80: "Band 8.0 giúp vượt xa ngưỡng đăng ký hành nghề và phỏng vấn lâm sàng.",
+    },
+    {
+      label: "Student Visa (Subclass 500)",
+      typical: "Tham chiếu mức Competent/Academic theo quy định mới nhất",
+      advantage80: "Giảm rủi ro bổ sung chứng chỉ, tăng độ thuyết phục trong Genuine Student.",
+    },
+    {
+      label: "Post-Study Work (Subclass 485)",
+      typical: "Tham chiếu mức điểm nâng cao & từng kỹ năng",
+      advantage80: "Chủ động hồ sơ sau tốt nghiệp không phải thi lại gấp rút.",
+    },
+    {
+      label: "Di trú tay nghề (Proficient vs Superior)",
+      typical: "Proficient: 7.0 mỗi kỹ năng (10 điểm) | Superior: 8.0 mỗi kỹ năng (20 điểm)",
+      advantage80: "Chênh lệch +10 điểm cộng quý giá trong hệ thống SkillSelect (EOI).",
+    },
+  ],
+};
+
+window.IELTS_DATA.BAND_GAP_DIAGNOSTICS = [
+  {
+    skill: "listening",
+    title: "Listening: 6.5 → 8.0+",
+    targetScore: "35–40 / 40 câu đúng",
+    plateau65: "Nghe được từ khóa rời rạc nhưng sập bẫy tự sửa lời (self-correction), thiếu 's/es', hoặc lúng túng trước giọng Anh-Úc nuốt âm /r/.",
+    action80: "Dự đoán từ loại trước khi nghe, bám cấu trúc chuyển ý (actually, rather, provided that), và luyện chép chính tả câu chứa paraphrase.",
+    cta: "Luyện Listening 8.0+",
+  },
+  {
+    skill: "reading",
+    title: "Reading: 6.5 → 8.0+",
+    targetScore: "35–40 / 40 câu đúng",
+    plateau65: "Dịch từng chữ mất thời gian, nhầm lẫn False với Not Given, hoặc chọn Matching Headings theo từ lặp lại thay vì ý chủ đạo cả đoạn.",
+    action80: "Xác định phạm vi tuyên bố (all / most / only / primarily), đọc câu chủ đề + câu chuyển hướng, và luôn khoanh vùng dẫn chứng chính xác.",
+    cta: "Luyện Reading 8.0+",
+  },
+  {
+    skill: "writing",
+    title: "Writing: 6.5 → 8.0+",
+    targetScore: "Task Response, Cohesion, Lexical, Grammar ≥ 8.0",
+    plateau65: "Mở bài sáo rỗng ('Every coin has two sides'), lạm dụng 'Moreover/Besides' máy móc, từ vựng chung chung ('very important', 'nowadays'), ý thiếu chiều sâu phản biện.",
+    action80: "Viết câu Overview súc tích số liệu nổi bật (Task 1), lập luận nhân-quả 2 tầng kèm sắc thái hedged (may, tend to, albeit) và collocation C1–C2 chính xác.",
+    cta: "Vào Writing Studio",
+  },
+  {
+    skill: "speaking",
+    title: "Speaking: 6.5 → 8.0+",
+    targetScore: "Trôi chảy tự nhiên, phát âm rõ nhịp, không học thuộc",
+    plateau65: "Trả lời Part 1 quá ngắn hoặc cứng nhắc; Part 2 hụt hơi trước mốc 1 phút 30; Part 3 chỉ nói cảm tính cá nhân thiếu góc nhìn xã hội.",
+    action80: "Áp dụng công thức PEEL + Nuance ở Part 3, làm chủ trọng âm câu/nối âm (Shadowing) và ghi âm tự sửa các lỗi thì/mạo từ.",
+    cta: "Vào Speaking Studio",
+  },
+];
+
+window.IELTS_DATA.ROADMAP_12_WEEKS = [
+  {
+    week: 1,
+    phase: "Giai đoạn 1: Phá trần 6.5 & Độ chính xác (Tuần 1–4)",
+    title: "Chẩn đoán điểm nghẽn & chuẩn hóa nền tảng học thuật Úc",
+    hours: 10,
+    focusSkills: ["Diagnostic", "Listening", "Vocabulary"],
+    tasks: [
+      "Làm bài chẩn đoán nhanh 4 kỹ năng trên mục Thi thử & Biểu đồ.",
+      "Nắm vững quy tắc làm tròn Band và kiểm tra chuẩn đầu vào ngành mục tiêu tại Úc.",
+      "Hoàn thành Listening Part 1 & Part 2, ghi chú toàn bộ lỗi số/chính tả.",
+      "Học 15 collocation đầu tiên chủ đề Education & Research bằng Flashcard SRS.",
+    ],
+  },
+  {
+    week: 2,
+    phase: "Giai đoạn 1: Phá trần 6.5 & Độ chính xác (Tuần 1–4)",
+    title: "Tư duy phân biệt False vs Not Given & Cấu trúc Overview Task 1",
+    hours: 11,
+    focusSkills: ["Reading", "Writing", "Grammar"],
+    tasks: [
+      "Hoàn thành Reading Passage 1 (Indigenous Cultural Burning) và dùng nút Xem dẫn chứng cho mọi câu sai.",
+      "Phân tích bài mẫu Band 6.5 vs 8.5 của Writing Task 1 Line Chart (Năng lượng tái tạo Úc).",
+      "Luyện chuyên đề Ngữ pháp 1 & 2 (Inversion và Participle Clauses) đạt ≥ 80%.",
+      "Shadowing 2 chủ đề Speaking Part 1 theo giọng Anh-Úc hoặc Anh-Anh.",
+    ],
+  },
+  {
+    week: 3,
+    phase: "Giai đoạn 1: Phá trần 6.5 & Độ chính xác (Tuần 1–4)",
+    title: "Bóc bẫy Paraphrase Listening Part 3 & Khung luận điểm Task 2",
+    hours: 12,
+    focusSkills: ["Listening", "Writing", "Speaking"],
+    tasks: [
+      "Nghe và chữa bẫy Listening Part 3 (Urban Heat Islands Tutorial) ở tốc độ 1.0x rồi 1.15x.",
+      "Viết hoàn chỉnh 1 bài Task 2 (Online University Degrees), chạy Bộ phân tích Offline xóa từ sáo rỗng.",
+      "Ghi âm 2 Cue Cards Speaking Part 2 (đủ 2 phút liên tục, không lặp từ nối 'and then').",
+      "Ôn lại toàn bộ thẻ từ SRS đến hạn và học thêm chủ đề Environment & Energy.",
+    ],
+  },
+  {
+    week: 4,
+    phase: "Giai đoạn 1: Phá trần 6.5 & Độ chính xác (Tuần 1–4)",
+    title: "Chuẩn hóa dấu câu, mệnh đề phức & Tổng kết Tháng 1",
+    hours: 12,
+    focusSkills: ["Grammar", "Reading", "Mock"],
+    tasks: [
+      "Luyện chuyên đề Ngữ pháp 3 & 4 (Cleft/Fronting và Concessive Contrast).",
+      "Làm lại Reading Passage 2 (Bilingualism) dưới áp lực đồng hồ 20 phút.",
+      "Viết Task 1 Grouped Bar Chart (International Student Enrolments) đạt 175–200 từ.",
+      "Nhập điểm tự đánh giá Tháng 1 vào biểu đồ tiến bộ và rà soát kỹ năng thấp nhất.",
+    ],
+  },
+  {
+    week: 5,
+    phase: "Giai đoạn 2: Tăng tốc học thuật 7.5–8.0 (Tuần 5–8)",
+    title: "Làm chủ giọng học thuật Part 4 & Tư duy Nominalisation",
+    hours: 13,
+    focusSkills: ["Listening", "Writing", "Grammar"],
+    tasks: [
+      "Hoàn thành Listening Part 4 (Solar Microgrids South Australia), đạt 6/6 chính xác danh từ số ít/nhiều.",
+      "Thực hành biến đổi câu Band 6.5 → 8.0 bằng Nominalisation (Ngữ pháp chuyên đề 6).",
+      "Viết Task 2 (AI Automation & Graduate Employment) có phản biện 2 chiều rõ rệt.",
+      "Ôn chủ đề từ vựng Technology & AI và Urbanisation & Housing (30 mục).",
+    ],
+  },
+  {
+    week: 6,
+    phase: "Giai đoạn 2: Tăng tốc học thuật 7.5–8.0 (Tuần 5–8)",
+    title: "Biểu đồ Quy trình (Process), Bản đồ (Map) & Part 3 Phản biện",
+    hours: 13,
+    focusSkills: ["Writing", "Speaking", "Reading"],
+    tasks: [
+      "Luyện viết Task 1 Process Diagram (Desalination Perth) chú trọng bị động và trình tự.",
+      "Luyện viết Task 1 Dual Map (Coastal University Precinct) dùng từ vựng phương hướng chuẩn xác.",
+      "Tập trả lời 12 câu Speaking Part 3 theo khung PEEL + Nuance.",
+      "Đọc và định vị dẫn chứng toàn bộ câu Y/N/NG ở Reading Passage 3 (Algorithmic Governance).",
+    ],
+  },
+  {
+    week: 7,
+    phase: "Giai đoạn 2: Tăng tốc học thuật 7.5–8.0 (Tuần 5–8)",
+    title: "Academic Hedging, Sắc thái từ vựng & Độ tự nhiên khi nói",
+    hours: 14,
+    focusSkills: ["Grammar", "Vocabulary", "Speaking"],
+    tasks: [
+      "Hoàn thành Ngữ pháp chuyên đề 5 & 7 (Inverted Conditionals & Academic Hedging).",
+      "Luyện Trắc nghiệm Nâng cấp từ vựng đạt ≥ 85% trên các chủ đề Health & Economy.",
+      "Ghi âm 3 Cue Cards Speaking Part 2 khác nhau, kiểm tra nhịp dừng và nhấn ý chính.",
+      "Đọc lại 2 bài Writing đã lưu tuần 3–5 và tự nâng cấp ít nhất 6 câu lên chuẩn C1–C2.",
+    ],
+  },
+  {
+    week: 8,
+    phase: "Giai đoạn 2: Tăng tốc học thuật 7.5–8.0 (Tuần 5–8)",
+    title: "Bứt tốc nửa chặng: Kiểm tra tốc độ & Tính đồng đều 4 kỹ năng",
+    hours: 14,
+    focusSkills: ["Mock", "Listening", "Writing"],
+    tasks: [
+      "Làm trọn bộ Mock Test giữa khóa và cập nhật điểm vào biểu đồ xu hướng.",
+      "Nghe lại cả 4 bài Listening ở tốc độ 1.15x để luyện độ nhạy bắt âm giọng Úc.",
+      "Viết Task 2 (Urban Density vs Sustainability) hoàn thành đúng trong 40 phút.",
+      "Soát lỗi dấu câu & liên từ cơ học qua chuyên đề Ngữ pháp 8.",
+    ],
+  },
+  {
+    week: 9,
+    phase: "Giai đoạn 3: Thực chiến phòng thi & Mài giũa 8.5 (Tuần 9–12)",
+    title: "Phân bổ thời gian chuẩn xác & Triệt tiêu lỗi vặt",
+    hours: 14,
+    focusSkills: ["Reading", "Writing", "Vocabulary"],
+    tasks: [
+      "Làm Reading 3 bài liên tục (60 phút) không tra từ điển, soát lỗi trong 5 phút cuối.",
+      "Viết Task 2 (Fundamental Science vs Healthcare) chú trọng tính mạch lạc từng đoạn.",
+      "Học chủ đề Society & Policy và Task 1 Precision & Cohesion (30 mục).",
+      "Tự rà soát bảng lỗi cá nhân lặp lại trên mục Writing & Listening.",
+    ],
+  },
+  {
+    week: 10,
+    phase: "Giai đoạn 3: Thực chiến phòng thi & Mài giũa 8.5 (Tuần 9–12)",
+    title: "Đánh bóng Speaking 8.0+ & Lập luận phản biện đa tầng",
+    hours: 14,
+    focusSkills: ["Speaking", "Writing"],
+    tasks: [
+      "Luyện trọn vẹn 1 phiên Speaking giả lập Part 1 → Part 2 → Part 3 không ngắt quãng.",
+      "Tập Shadowing 3 bài mẫu Part 2 với ngữ điệu lên xuống tự nhiên (nhấn trọng âm nội dung).",
+      "Viết Task 2 (Remote Working & Work-Life Balance) và xuất file Word lưu trữ rà lỗi.",
+      "Ôn lại toàn bộ câu sai trong Reading Passage 1–3 cho tới khi giải thích được bằng tiếng Việt.",
+    ],
+  },
+  {
+    week: 11,
+    phase: "Giai đoạn 3: Thực chiến phòng thi & Mài giũa 8.5 (Tuần 9–12)",
+    title: "Mô phỏng áp lực phòng thi & Kiểm soát tâm lý",
+    hours: 15,
+    focusSkills: ["Mock", "Listening", "Reading", "Writing"],
+    tasks: [
+      "Làm bài Mock Test mô phỏng nghiêm túc (không tạm dừng đồng hồ, không mở transcript).",
+      "Viết Task 2 (Indigenous Languages Preservation) đúng 280–320 từ trong 38 phút + 2 phút soát lỗi.",
+      "Duyệt nhanh 120 thẻ từ vựng, tập trung 100% vào nhóm thẻ trạng thái 'Cần ôn gấp'.",
+      "Chuẩn bị tâm lý & chiến thuật 2 phút cuối kiểm tra số nhiều, thì động từ, chính tả Anh/Úc nhất quán.",
+    ],
+  },
+  {
+    week: 12,
+    phase: "Giai đoạn 3: Thực chiến phòng thi & Mài giũa 8.5 (Tuần 9–12)",
+    title: "Về đích Band 8.0+ & Hoàn thiện kế hoạch nộp hồ sơ Úc",
+    hours: 8,
+    focusSkills: ["Review", "Speaking", "Australia"],
+    tasks: [
+      "Không nhồi đề mới; đọc lại các bài Writing Band 8.5 đã tự chỉnh sửa tốt nhất.",
+      "Khởi động tai nhẹ bằng 15 phút Listening tốc độ 1.0x và 10 phút Speaking tự do.",
+      "Xác nhận lại điểm chuẩn chính thức mới nhất của trường đại học và thị thực Úc trên website gốc.",
+      "Ngủ đủ giấc, sẵn sàng bước vào phòng thi với tâm thế tự tin và độ chính xác 8.0+.",
+    ],
+  },
+];
+
+window.IELTS_DATA.AUSSIE_ACCENT_GUIDE = {
+  phonetics: [
+    {
+      feature: "Non-rhotic /r/ (không bật âm /r/ cuối)",
+      example: "car, paper, Melbourne, quarter",
+      tip: "Trong Listening Úc, 'car' nghe như /kɑː/, 'quarter' nghe gần /ˈkwɔːtə/. Hãy chú ý nguyên âm dài trước /r/ thay vì chờ tiếng rung lưỡi.",
+    },
+    {
+      feature: "Nguyên âm /eɪ/ hơi mở thành /æɪ/",
+      example: "day, today, Australia, main",
+      tip: "Người Úc đọc 'today' gần giống 'to-die' nhẹ đối với tai mới nghe. Kết hợp ngữ cảnh câu để tránh ghi nhầm từ đồng âm.",
+    },
+    {
+      feature: "Nguyên âm /aɪ/ kéo tròn hơn về /ɑɪ/",
+      example: "price, time, nine, library",
+      tip: "Đặc biệt quan trọng khi nghe giá tiền, số điện thoại và giờ hẹn (nine vs five).",
+    },
+    {
+      feature: "High Rising Terminal (lên giọng cuối câu trần thuật)",
+      example: "We moved to Carlton last Tuesday↗, near the tram stop↗.",
+      tip: "Đừng nhầm câu kể lên giọng là câu hỏi! Trong Part 1 & Part 2, hãy bám từ khóa chức năng để phân biệt câu khẳng định và câu hỏi thật.",
+    },
+    {
+      feature: "Lược âm /t/ giữa nguyên âm (Flap T)",
+      example: "university, city, water, twenty",
+      tip: "Số 'twenty' có thể nghe nhanh như 'twenny' và 'sixty' khác 'sixteen' chủ yếu ở trọng âm âm tiết cuối ('six-TEEN' vs 'SIX-ty').",
+    },
+  ],
+  campusGlossary: [
+    { term: "fortnight", meaning: "2 tuần lễ (14 ngày)", note: "Rất hay xuất hiện trong hợp đồng thuê nhà Part 1 ('rent paid fortnightly')." },
+    { term: "bond", meaning: "tiền đặt cọc thuê nhà", note: "Thường tương đương 4 tuần tiền thuê tại Úc, hoàn lại khi trả phòng đạt chuẩn." },
+    { term: "unit / subject", meaning: "môn học / học phần", note: "Đại học Úc thường gọi môn học là 'unit' hoặc 'subject' thay vì 'class'." },
+    { term: "tutorial (tute)", meaning: "buổi thảo luận nhóm nhỏ", note: "Phân biệt với 'lecture' (giảng đường lớn) và 'workshop' (thực hành)." },
+    { term: "extension", meaning: "gia hạn nộp bài luận", note: "Từ khóa quen thuộc ở Listening Part 3 khi sinh viên xin giảng viên thêm thời gian." },
+    { term: "rubric", meaning: "bảng tiêu chí chấm điểm", note: "Dùng chuẩn khi bàn luận đánh giá học thuật trong Reading/Writing/Speaking." },
+    { term: "O-Week", meaning: "Tuần lễ định hướng tân sinh viên", note: "Orientation Week — bối cảnh phổ biến của Listening Part 2." },
+    { term: "OSHC", meaning: "Bảo hiểm y tế sinh viên quốc tế", note: "Overseas Student Health Cover — điều kiện bắt buộc khi du học Úc." },
+  ],
+};

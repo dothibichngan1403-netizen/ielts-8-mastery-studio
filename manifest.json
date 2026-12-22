@@ -1,0 +1,26 @@
+{
+  "name": "IELTS 8.0+ Mastery Studio - Australia Edition",
+  "short_name": "IELTS 8.0+",
+  "description": "Ứng dụng tự học IELTS Academic từ Band 6.5 bứt phá lên Band 8.0+ chuẩn bị du học Úc",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0B2239",
+  "background_color": "#0B2239",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

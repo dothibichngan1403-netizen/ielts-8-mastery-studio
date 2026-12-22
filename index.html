@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light" data-font="md">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="IELTS 8.0+">
+  <meta name="theme-color" content="#0B2239">
+  <meta name="description" content="Ứng dụng ôn luyện IELTS Academic 6.5 lên 8.0+ chuẩn bị du học Úc - Đa nền tảng Windows, MacBook, iPad, iPhone, Android">
+  <title>IELTS 8.0+ Mastery Studio - Australia Edition</title>
+  <link rel="icon" href="./assets/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar" aria-label="Điều hướng chính">
+      <div class="brand">
+        <img src="./assets/apple-touch-icon.png" alt="IELTS 8.0+ AU" class="brand-logo" width="44" height="44">
+        <div class="brand-text">
+          <div class="brand-title">IELTS 8.0+</div>
+          <div class="brand-sub">Mastery Studio • AU</div>
+        </div>
+      </div>
+
+      <nav class="side-nav" id="sideNav">
+        <button type="button" class="nav-btn active" data-tab="dashboard"><span class="nav-ico">🏠</span><span>Tổng quan &amp; Úc</span></button>
+        <button type="button" class="nav-btn" data-tab="listening"><span class="nav-ico">🎧</span><span>Listening 8.0+</span></button>
+        <button type="button" class="nav-btn" data-tab="reading"><span class="nav-ico">📖</span><span>Reading 8.0+</span></button>
+        <button type="button" class="nav-btn" data-tab="writing"><span class="nav-ico">✍️</span><span>Writing Studio</span></button>
+        <button type="button" class="nav-btn" data-tab="speaking"><span class="nav-ico">🎙️</span><span>Speaking Studio</span></button>
+        <button type="button" class="nav-btn" data-tab="vocabulary"><span class="nav-ico">🗂️</span><span>Từ vựng &amp; SRS</span></button>
+        <button type="button" class="nav-btn" data-tab="grammar"><span class="nav-ico">🧩</span><span>Ngữ pháp 8.0+</span></button>
+        <button type="button" class="nav-btn" data-tab="mocktest"><span class="nav-ico">📈</span><span>Thi thử &amp; Biểu đồ</span></button>
+        <button type="button" class="nav-btn" data-tab="devices"><span class="nav-ico">📱</span><span>Đa thiết bị &amp; QR</span></button>
+      </nav>
+
+      <div class="sidebar-goal-box">
+        <div class="goal-label">Mục tiêu Du học Úc</div>
+        <div class="goal-score" id="sidebarGoalScore">6.5 → 8.0+</div>
+        <div class="goal-progress-track"><div class="goal-progress-fill" id="sidebarProgressFill" style="width:0%"></div></div>
+        <div class="goal-meta" id="sidebarProgressMeta">0% lộ trình 12 tuần</div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="main-col">
+      <header class="top-header">
+        <div class="header-left">
+          <div class="mobile-brand">
+            <img src="./assets/apple-touch-icon.png" alt="Logo" width="32" height="32" class="mobile-logo">
+            <span class="mobile-title">IELTS 8.0+ AU</span>
+          </div>
+          <div class="page-heading" id="pageHeading">Tổng quan &amp; Du học Úc</div>
+        </div>
+
+        <div class="header-actions">
+          <div class="seg-group" role="group" aria-label="Cỡ chữ">
+            <button type="button" class="tool-btn" data-font-set="md" title="Cỡ chữ chuẩn">A-</button>
+            <button type="button" class="tool-btn" data-font-set="lg" title="Cỡ chữ lớn">A</button>
+            <button type="button" class="tool-btn" data-font-set="xl" title="Cỡ chữ rất lớn">A+</button>
+          </div>
+          <div class="seg-group" role="group" aria-label="Giao diện màu">
+            <button type="button" class="tool-btn" data-theme-set="light" title="Giao diện sáng">☀️</button>
+            <button type="button" class="tool-btn" data-theme-set="warm" title="Giấy ấm dịu mắt">📜</button>
+            <button type="button" class="tool-btn" data-theme-set="dark" title="Ban đêm">🌙</button>
+          </div>
+          <button type="button" class="tool-btn btn-gold-outline" id="btnOpenQrModal">📱 QR</button>
+          <button type="button" class="tool-btn btn-gold hidden" id="btnInstallPwa">Cài App</button>
+        </div>
+      </header>
+
+      <!-- Mobile/Tablet Sticky Horizontal Tabs -->
+      <nav class="mobile-tabs" id="mobileTabs" aria-label="Chọn phân hệ">
+        <button type="button" class="m-tab active" data-tab="dashboard">Tổng quan</button>
+        <button type="button" class="m-tab" data-tab="listening">Listening</button>
+        <button type="button" class="m-tab" data-tab="reading">Reading</button>
+        <button type="button" class="m-tab" data-tab="writing">Writing</button>
+        <button type="button" class="m-tab" data-tab="speaking">Speaking</button>
+        <button type="button" class="m-tab" data-tab="vocabulary">Từ vựng</button>
+        <button type="button" class="m-tab" data-tab="grammar">Ngữ pháp</button>
+        <button type="button" class="m-tab" data-tab="mocktest">Thi thử</button>
+        <button type="button" class="m-tab" data-tab="devices">Đa thiết bị</button>
+      </nav>
+
+      <!-- Dynamic Main Workspace -->
+      <main id="appMain" class="app-main" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <!-- Mandatory Fixed Footer on EVERY Screen & EVERY Tab -->
+  <footer class="app-footer" role="contentinfo">
+    <div class="footer-inner">
+      <span class="footer-badge">Australia Edition • Band 6.5 → 8.0+</span>
+      <span class="footer-contact">
+        <span>Ngân Đỗ - </span><a href="tel:0902652225" class="footer-phone" aria-label="Gọi Ngân Đỗ 0902.65.2225">0902.65.2225</a>
+      </span>
+    </div>
+  </footer>
+
+  <!-- Quick QR Modal -->
+  <div class="modal-backdrop hidden" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="qrModalTitle">Mở trên điện thoại / iPad / MacBook</h2>
+        <button type="button" class="icon-close" id="btnCloseQrModal" aria-label="Đóng">✕</button>
+      </div>
+      <div class="modal-body" id="qrModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="appToast" role="status" aria-live="polite"></div>
+
+  <script src="./data/curriculum_core.js"></script>
+  <script src="./data/curriculum_skills.js"></script>
+  <script src="./data/curriculum_vocab_grammar.js"></script>
+  <script src="./qrcode.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

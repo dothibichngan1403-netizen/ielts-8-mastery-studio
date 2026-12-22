@@ -1,0 +1,17 @@
+HUONG DAN DEPLOY HTTPS DE DUNG TREN IPHONE / IPAD / ANDROID (PWA)
+=================================================================
+1. GitHub Pages (Mien phi, nhanh nhat):
+   - Tao 1 repo cong khai tren GitHub (vd: ielts-8-mastery-studio).
+   - Tai toan bo noi dung BEN TRONG thu muc Web_Deploy_PWA nay len nhanh main
+     (bao gom index.html, manifest.json, sw.js, .nojekyll, data/, assets/).
+   - Vao Settings -> Pages -> Deploy from branch: main / (root).
+   - Cho ~1 phut, mo link HTTPS tren iPhone Safari -> Bam Chia se -> Them vao MH chinh.
+
+2. Netlify Drop (Keo tha 10 giay):
+   - Vao https://app.netlify.com/drop -> Keo ca thu muc Web_Deploy_PWA vao.
+   - Nhan ngay link HTTPS co quyen Micro ghi am Speaking cho iPhone/Android.
+
+3. Luu y Micro tren iOS Safari:
+   - Safari iPhone/iPad chi cap quyen Micro on dinh khi mo bang HTTPS hoac localhost.
+
+Ho tro: Ngan Do - 0902.65.2225
